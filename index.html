@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country & Weather Explorer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!--Name: Rahat Sahriar, ID: 2330385-->
+    <nav class="navbar">
+        <h3>Country & Weather Explorer</h3>
+        <div>
+            <a href="#">Home</a>
+            <a href="#countryDisplay">Countries</a>
+            <a href="#footerInfo">About</a>
+        </div>
+    </nav>
+
+    <div class="heroSection">
+        <h2>Explore Global Countries & Live Weather</h2>
+        <p>Search for a country to see its flag, capital , live weather and photos</p>
+
+        <div class="searchBoxWrapper">
+            <input id="countryInput" type="text" placeholder="Ex: Bangladesh, Italy, Japan...">
+            <button class="searchBtn" type="button" onclick="searchCountry()">Search</button>
+        </div>
+
+        <div class="quickButtons">
+            <span>Popular:</span>
+            <button type="button" onclick="quickSearch('Bangladesh')">Bangladesh</button>
+            <button type="button" onclick="quickSearch('Italy')">Italy</button>
+            <button type="button" onclick="quickSearch('Japan')">Japan</button>
+            <button type="button" onclick="quickSearch('Canada')">Canada</button>
+        </div>
+    </div>
+
+    <div class="mainContainer">
+        <div id="countryDisplay"></div>
+        <div id="photoSection" class="photoSection"></div>
+    </div>
+
+    <footer id="footerInfo" class="customFooter">
+        <p>Developed by <b>Rahat Sahriar</b> | ID: 2330385 </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
